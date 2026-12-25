@@ -23,15 +23,21 @@ I'm a Software Engineer with over 15 years of experience crafting innovative tec
 
 ### Amazon Web Services
 
-- ☁️ [AWS Certified Cloud Practitioner (2024-2027)][credly:aws:cloud-practitioner]
+- 🏛️ [AWS Certified Solutions Architect – Associate (2025-2028)][credly:aws:solutions-architect]
+- ☁️ [AWS Certified Cloud Practitioner (2024-2028)][credly:aws:cloud-practitioner]
 - 💻 [AWS Certified Developer – Associate (2024-2027)][credly:aws:developer]
 
 ### GitHub
 
-- 📚 [GitHub Foundations (2024-2027)][credly:github:foundations]
+- 📚 [GitHub Foundations (2024)][credly:github:foundations]
 - 🔐 [GitHub Advanced Security (2024-2027)][credly:github:advanced-security]
 - 🤖 [GitHub Copilot (2024-2027)][credly:github:copilot]
-- 🔄 [GitHub Actions (2024)][credly:github:actions]
+- 🔄 [GitHub Actions (2024-2027)][credly:github:actions]
+- 🛡️ [GitHub Administration (2025-2029)][credly:github:administration]
+
+### MongoDB
+
+- 🍃 [From Relational Model (SQL) to MongoDB's Document Model (2025)][credly:mongodb:relational]
 
 ## 🛠️ Tech Stack
 
@@ -82,6 +88,14 @@ const skills = {
 
 ## 🌟 Featured Projects
 
+### SprintQuest
+
+🃏 **[Try it live](https://sprint-quest.johnnyhuirilef.dev)**: realtime planning poker for teams, with no accounts and nothing to install.
+
+- 🔒 The database decides what each participant can read, so nobody sees another vote before the reveal
+- 🏗️ The rules of each round are enforced in Postgres, not in the interface
+- 🧰 Astro, React, TypeScript, Supabase and Cloudflare Workers
+
 ### Cloud Infrastructure
 
 ```typescript
@@ -118,6 +132,7 @@ Got an interesting project or want to discuss technology? I'd love to chat!
 - 🌐 [johnnyhuirilef.dev](https://johnnyhuirilef.dev)
 
 <!-- Links Credly AWS -->
+[credly:aws:solutions-architect]: https://www.credly.com/badges/607900fd-9e3e-41e9-a4cc-9cfa02a62a51
 [credly:aws:cloud-practitioner]: https://www.credly.com/badges/1dd2d2a6-d246-442a-95d4-1f315552a134
 [credly:aws:developer]: https://www.credly.com/badges/c66297c4-a5b2-4332-b8a1-c08402c2e9c0
 
@@ -126,3 +141,7 @@ Got an interesting project or want to discuss technology? I'd love to chat!
 [credly:github:copilot]: https://www.credly.com/badges/82de1948-d6df-4d21-82ce-0c4493c2fc65
 [credly:github:actions]: https://www.credly.com/badges/5e53306a-7f98-4290-bf21-8575065edf17
 [credly:github:advanced-security]: https://www.credly.com/badges/7f379318-8a3c-4119-a395-9818a00be8bf
+[credly:github:administration]: https://www.credly.com/badges/ba7115b8-a879-450e-ae9b-920e2d4e8c6c
+
+<!-- Links Credly MongoDB -->
+[credly:mongodb:relational]: https://www.credly.com/badges/8e744087-cb9f-49dc-815c-0473449f1d60
