@@ -7,7 +7,7 @@
 
 ## 🚀 About Me
 
-I'm a Software Engineer with over 15 years of experience crafting innovative technological solutions. As a Technical Lead and Senior Software Developer, I'm passionate about creating systems that not only work but truly impact people's lives.
+I'm a Software Engineer with over 15 years of experience and **Technical Lead, Payments at Cencosud**, where I lead the technical side of the core of the e-commerce payments platform. I'm passionate about creating systems that not only work but truly impact people's lives.
 
 > "The most powerful technology is the one that solves real problems and improves people's lives"
 
@@ -18,6 +18,16 @@ I'm a Software Engineer with over 15 years of experience crafting innovative tec
 - 🤝 Collaborative Work Culture Advocate
 - ☁️ AWS Certified Expert
 - 📚 Lifelong Technology Learner
+
+## 💼 What I'm Doing Now
+
+**Technical Lead, Payments · Cencosud** (Sep 2026 – Present)
+
+- 💳 Technical leadership of the payment lifecycle: authorization, capture and refunds
+- 🔌 Integration of payment methods and combined payments within a single purchase
+- 🔎 Production troubleshooting and better traceability of each payment
+- 📐 Engineering standards for serverless services: testing, contracts and documentation
+- 🤝 Mentoring, code review and knowledge sharing
 
 ## 🎓 Certifications
 
@@ -119,7 +129,7 @@ const cloudExpertise = {
 const currentFocus = {
     technologies: ['Typescript', 'Go', 'Python', 'Cloud Native'],
     architecture: ['DDD', 'Clean Architecture', 'Event Sourcing'],
-    interests: ['System Design', 'Performance Optimization', 'Functional Programming']
+    interests: ['Payment Systems', 'System Design', 'Performance Optimization', 'Functional Programming']
 };
 ```
 
