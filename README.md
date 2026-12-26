@@ -96,6 +96,16 @@ const skills = {
 - ☁️ Designed scalable AWS architecture
 - 🔄 Successfully migrated legacy modules to React
 
+## 🤝 Open Source
+
+I contribute to the tools I use to build backends, with [more than 60 merged pull requests][oss:all] across fixes and documentation.
+
+- 🐈 [NestJS][oss:nestjs]: microservices, Fastify and server-sent events in the core, plus the official packages and the documentation
+- 🚂 [Express and pillarjs][oss:express]: my first merged contributions, in `finalhandler`, `body-parser` and the documentation
+- 🧱 [Nx][oss:nx]: support for NestJS 12
+
+I also test changes from other people and share the results with the maintainers.
+
 ## 🌟 Featured Projects
 
 ### SprintQuest
@@ -140,6 +150,12 @@ Got an interesting project or want to discuss technology? I'd love to chat!
 - 📧 [hello@johnnyhuirilef.dev](mailto:hello@johnnyhuirilef.dev)
 - 📱 [LinkedIn](https://linkedin.com/in/johnnyhuirilef)
 - 🌐 [johnnyhuirilef.dev](https://johnnyhuirilef.dev)
+
+<!-- Links Open Source -->
+[oss:all]: https://github.com/search?type=pullrequests&q=author%3Ajohnnyhuirilef+is%3Apr+is%3Amerged+org%3Anestjs+org%3Aexpressjs+org%3Apillarjs+repo%3Anrwl%2Fnx
+[oss:nestjs]: https://github.com/search?type=pullrequests&q=author%3Ajohnnyhuirilef+is%3Apr+is%3Amerged+org%3Anestjs
+[oss:express]: https://github.com/search?type=pullrequests&q=author%3Ajohnnyhuirilef+is%3Apr+is%3Amerged+org%3Aexpressjs+org%3Apillarjs
+[oss:nx]: https://github.com/nrwl/nx/pull/36937
 
 <!-- Links Credly AWS -->
 [credly:aws:solutions-architect]: https://www.credly.com/badges/607900fd-9e3e-41e9-a4cc-9cfa02a62a51
