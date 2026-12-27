@@ -98,14 +98,25 @@ const skills = {
 
 ## 🤝 Open Source
 
-I contribute to the tools I use to build backends, with [more than 60 merged pull requests][oss:all] across fixes and documentation.
+### Contributions
 
-- 🐈 [NestJS][oss:nestjs]: microservices, Fastify and server-sent events in the core, plus the official packages and the documentation
-- 🚂 [Express and pillarjs][oss:express]: my first merged contributions, in `finalhandler`, `body-parser` and the documentation
-- 🧱 [Nx][oss:nx]: support for NestJS 12
-- 🚀 [nx-astro][oss:nx-astro]: an Nx plugin for Astro, published on npm
+I contribute to the tools I use to build backends. These are my [merged pull requests][oss:all] as of December 2026:
 
-I also test changes from other people and share the results with the maintainers.
+| Project | Merged | What I contributed |
+| --- | --- | --- |
+| 🐈 [NestJS][oss:nestjs] | 60 | 44 fixes, all with tests, and 16 documentation changes across 18 official repositories. In the core: microservices, Fastify and server-sent events |
+| 🚂 [Express and pillarjs][oss:express] | 3 | A fix in `finalhandler` and two documentation changes |
+| 🧱 [Nx][oss:nx] | 1 | Support for NestJS 12, released in Nx 24.1.0 |
+
+- 🐛 I reported 70 NestJS issues, almost all with a [public reproduction][oss:repros], and 65 are closed as completed
+- 🧪 I also test changes from other people and share the results on their pull requests
+
+### My projects
+
+| Project | What it does | Packages |
+| --- | --- | --- |
+| 🍃 [Code Lovers Toolkit][oss:toolkit] | Type-safe MongoDB libraries with Zod, for Node.js and NestJS | [`mongo`][npm:mongo] · [`nest-mongo`][npm:nest-mongo] · [`nest-ts-valid-mongodb`][npm:nest-ts-valid-mongodb] |
+| 🚀 [nx-astro][oss:nx-astro] | An Nx plugin for Astro: cached tasks, project graph and generators | [`nx-astro`][npm:nx-astro] |
 
 ## 🌟 Featured Projects
 
@@ -157,7 +168,13 @@ Got an interesting project or want to discuss technology? I'd love to chat!
 [oss:nestjs]: https://github.com/search?type=pullrequests&q=author%3Ajohnnyhuirilef+is%3Apr+is%3Amerged+org%3Anestjs
 [oss:express]: https://github.com/search?type=pullrequests&q=author%3Ajohnnyhuirilef+is%3Apr+is%3Amerged+org%3Aexpressjs+org%3Apillarjs
 [oss:nx]: https://github.com/nrwl/nx/pull/36937
+[oss:repros]: https://github.com/johnnyhuirilef/nestjs-repros
+[oss:toolkit]: https://github.com/johnnyhuirilef/toolkit
 [oss:nx-astro]: https://github.com/code-lovers/nx-astro
+[npm:mongo]: https://www.npmjs.com/package/@code-lovers/mongo
+[npm:nest-mongo]: https://www.npmjs.com/package/@code-lovers/nest-mongo
+[npm:nest-ts-valid-mongodb]: https://www.npmjs.com/package/@code-lovers/nest-ts-valid-mongodb
+[npm:nx-astro]: https://www.npmjs.com/package/@code-lovers/nx-astro
 
 <!-- Links Credly AWS -->
 [credly:aws:solutions-architect]: https://www.credly.com/badges/607900fd-9e3e-41e9-a4cc-9cfa02a62a51
