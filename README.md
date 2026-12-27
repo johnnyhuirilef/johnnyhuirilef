@@ -103,6 +103,7 @@ I contribute to the tools I use to build backends, with [more than 60 merged pul
 - 🐈 [NestJS][oss:nestjs]: microservices, Fastify and server-sent events in the core, plus the official packages and the documentation
 - 🚂 [Express and pillarjs][oss:express]: my first merged contributions, in `finalhandler`, `body-parser` and the documentation
 - 🧱 [Nx][oss:nx]: support for NestJS 12
+- 🚀 [nx-astro][oss:nx-astro]: an Nx plugin for Astro, published on npm
 
 I also test changes from other people and share the results with the maintainers.
 
@@ -156,6 +157,7 @@ Got an interesting project or want to discuss technology? I'd love to chat!
 [oss:nestjs]: https://github.com/search?type=pullrequests&q=author%3Ajohnnyhuirilef+is%3Apr+is%3Amerged+org%3Anestjs
 [oss:express]: https://github.com/search?type=pullrequests&q=author%3Ajohnnyhuirilef+is%3Apr+is%3Amerged+org%3Aexpressjs+org%3Apillarjs
 [oss:nx]: https://github.com/nrwl/nx/pull/36937
+[oss:nx-astro]: https://github.com/code-lovers/nx-astro
 
 <!-- Links Credly AWS -->
 [credly:aws:solutions-architect]: https://www.credly.com/badges/607900fd-9e3e-41e9-a4cc-9cfa02a62a51
