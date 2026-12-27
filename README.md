@@ -16,7 +16,7 @@ I'm a Software Engineer with over 15 years of experience and **Technical Lead, P
 - 🎯 Clean and Scalable Architecture Specialist
 - 🌱 Passionate Technical Leader and Mentor
 - 🤝 Collaborative Work Culture Advocate
-- ☁️ AWS Certified Expert
+- ☁️ AWS Certified: Solutions Architect, Developer and Cloud Practitioner
 - 📚 Lifelong Technology Learner
 
 ## 💼 What I'm Doing Now
@@ -78,11 +78,11 @@ const skills = {
 
 ## 🏆 Key Achievements
 
-### Aramco App & SIS Integration
+### Aramco Service Station Platform
 
-- 📱 Developed mobile app using React Native and NestJS
-- 🔄 Implemented Event-Driven architecture
-- 👥 Led DDD training for development team
+- 🧭 Led the initial design as Technical Lead, on Azure
+- 🔄 Chose DDD and an event-driven design for the platform
+- 👥 Led DDD training for the development team
 
 ### Pactolus - Cencosud
 
@@ -92,7 +92,7 @@ const skills = {
 
 ### ClassTrack
 
-- 🎓 Platform used by +200 schools in Chile
+- 🎓 Platform used by about 200 schools and 50,000 students in Chile
 - ☁️ Designed scalable AWS architecture
 - 🔄 Successfully migrated legacy modules to React
 
@@ -178,8 +178,8 @@ Got an interesting project or want to discuss technology? I'd love to chat!
 
 <!-- Links Credly AWS -->
 [credly:aws:solutions-architect]: https://www.credly.com/badges/607900fd-9e3e-41e9-a4cc-9cfa02a62a51
-[credly:aws:cloud-practitioner]: https://www.credly.com/badges/1dd2d2a6-d246-442a-95d4-1f315552a134
-[credly:aws:developer]: https://www.credly.com/badges/c66297c4-a5b2-4332-b8a1-c08402c2e9c0
+[credly:aws:cloud-practitioner]: https://www.credly.com/badges/7cbd1cbb-c211-4034-b61f-b5b5797311ef
+[credly:aws:developer]: https://www.credly.com/badges/6bf3d067-84ad-435a-9339-709e0c544ea9
 
 <!-- Links Credly Github -->
 [credly:github:foundations]: https://www.credly.com/badges/36a89927-dfc6-42d2-a847-16a1b17bd6d5
